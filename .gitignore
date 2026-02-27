@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+models/
+*.keras
+*.h5
+
+# Training artifacts
+artifacts/
+
+# OS files
+.DS_Store
+Thumbs.db
